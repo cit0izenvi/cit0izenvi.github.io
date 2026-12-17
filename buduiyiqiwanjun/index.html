@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部队一起玩军嫂_军嫂联谊活动_军属故事分享平台</title>
+<meta name="description" content="部队一起玩军嫂官方品牌站，汇聚军嫂联谊活动、军属故事、家庭随军生活指南与军地共建资讯，传递军嫂温暖力量。">
+<meta name="keywords" content="部队一起玩军嫂,军嫂联谊活动,军嫂故事,军属生活,随军家庭">
+<meta name="author" content="部队一起玩军嫂">
+<meta property="og:title" content="部队一起玩军嫂_军嫂联谊活动_军属故事分享平台">
+<meta property="og:description" content="部队一起玩军嫂品牌站，汇聚军嫂联谊、军属故事、随军生活与军地共建资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-dark:#154556;
+  --brand-light:#2f89ab;
+  --accent:#d97a3a;
+  --accent-soft:#fbe9dc;
+  --bg:#f4f8fa;
+  --surface:#ffffff;
+  --line:#dbe6ec;
+  --text:#1c2b33;
+  --text-soft:#51656f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,69,86,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-light);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.48rem .78rem;border-radius:10px;font-size:.94rem;
+  color:var(--text-soft);font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#154556 0%,#1f5f7a 48%,#2f89ab 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,122,58,.42),transparent 55%);
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.9rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;font-weight:700;
+  background:rgba(255,255,255,.16);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p.lead{font-size:1.02rem;color:#e6f2f7;margin:0 0 1.6rem;max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:0;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,122,58,.34);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c2662a;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26);color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;}
+.hero-stats div{min-width:88px;}
+.hero-stats b{display:block;font-size:1.42rem;color:#ffd9bd;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#cfe6ef;}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(7,28,38,.4);
+  border:5px solid rgba(255,255,255,.2);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-tag{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .7rem;line-height:1.35;font-weight:800;}
+.section-head p{color:var(--text-soft);margin:0;font-size:.98rem;}
+.card-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));}
+
+/* Feature cards */
+.feature{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;box-shadow:0 2px 10px rgba(21,69,86,.05);
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd7e2;}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand-dark);font-weight:800;font-size:.92rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.06rem;margin:0 0 .5rem;}
+.feature p{margin:0;color:var(--text-soft);font-size:.93rem;}
+
+/* Activity directory */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:240px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.66rem .9rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--text);
+}
+.search-box input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(47,137,171,.18);}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--text-soft);
+  padding:.42rem .92rem;border-radius:999px;font-size:.86rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.act-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.act-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.act-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.act-meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;margin-bottom:.4rem;}
+.act-body h3{font-size:1.04rem;margin:0 0 .5rem;}
+.act-body p{font-size:.9rem;color:var(--text-soft);margin:0 0 .9rem;flex:1;}
+.act-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:var(--text-soft);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--text-soft);font-weight:600;transition:.2s;display:flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b4561c;}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--text-soft);padding:2rem;font-size:.95rem;}
+
+/* Story */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.story-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.story-img img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.story-text h2{margin-top:0;}
+.story-text p{color:var(--text-soft);font-size:.96rem;}
+.pull{
+  border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1rem;margin:1.2rem 0;
+  font-weight:700;color:var(--brand-dark);
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.1rem;}
+.chip{background:var(--accent-soft);color:#a8531c;padding:.3rem .8rem;border-radius:999px;font-size:.84rem;font-weight:700;}
+
+/* Guide timeline */
+.timeline{position:relative;padding-left:1.7rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-light),var(--accent));}
+.tl-item{position:relative;margin-bottom:1.5rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.47rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-light);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem;}
+.tl-item p{margin:0;color:var(--text-soft);font-size:.92rem;}
+
+/* FAQ */
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.25rem;font-size:.98rem;
+  font-weight:700;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f8fbfc;}
+.faq-q .m{color:var(--accent);font-size:1.2rem;line-height:1;transition:.2s;}
+.faq-item.open .faq-q .m{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.25rem 1.15rem;color:var(--text-soft);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:22px;padding:2.4rem;color:#fff;display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.4vw,1.75rem);}
+.cta-band p{margin:0;color:#d5e8f0;font-size:.95rem;}
+
+/* Footer */
+.site-footer{background:#12333f;color:#b9cfd8;padding:3rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.foot-grid p{font-size:.88rem;margin:0 0 .6rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:.45rem;font-size:.88rem;}
+.foot-grid a{color:#b9cfd8;}
+.foot-grid a:hover{color:#ffd9bd;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fabb6;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(21,69,86,.35);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,14px);
+  background:#173d4b;color:#fff;padding:.7rem 1.25rem;border-radius:12px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,34,44,.55);display:grid;place-items:center;padding:1.2rem;
+  z-index:100;opacity:0;visibility:hidden;transition:.22s;
+}
+.modal-mask.show{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.7rem;max-width:460px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem;}
+.modal p{color:var(--text-soft);font-size:.92rem;margin:0 0 1rem;}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;font-family:inherit;
+  font-size:.93rem;margin-bottom:.9rem;color:var(--text);
+}
+.modal textarea{min-height:96px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3rem;}
+  .hero-art{order:-1;max-width:620px;}
+  .story-wrap{grid-template-columns:1fr;gap:1.5rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem;}
+  .cta-band{grid-template-columns:1fr;text-align:left;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{display:none;width:100%;order:3;}
+  .nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .3rem;}
+  .nav a{padding:.6rem .8rem;}
+  section{padding:2.4rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{width:100%;}
+  .card-grid{grid-template-columns:1fr;}
+  .cta-band{padding:1.6rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:100%;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"部队一起玩军嫂",
+  "alternateName":"军嫂联谊与军属故事分享平台",
+  "url":"https://www.junshao-together.example",
+  "description":"部队一起玩军嫂品牌官方站，聚焦军嫂联谊活动、军属故事、随军生活指南与军地共建资讯。",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "knowsAbout":["军嫂联谊活动","军属生活","随军家庭","军地共建"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">军</span>部队一起玩军嫂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#activities">联谊活动</a></li>
+        <li><a href="#stories">军属故事</a></li>
+        <li><a href="#guide">随军指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">军嫂 · 军属 · 军地共建</span>
+        <h1>部队一起玩军嫂，让每一次相聚都成为家的延伸</h1>
+        <p class="lead">部队一起玩军嫂是一个面向军嫂与军属家庭的陪伴型品牌。我们组织线下联谊、分享军属故事、整理随军生活指南，让每一声军号背后，都有一份温暖的支撑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#activities">查看近期联谊活动</a>
+          <a class="btn btn-ghost" href="#stories">读军属真实故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>168</b><span>场联谊活动</span></div>
+          <div><b>4200+</b><span>位军嫂朋友</span></div>
+          <div><b>52</b><span>个共建单位</span></div>
+          <div><b>9</b><span>年持续陪伴</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=70" alt="部队一起玩军嫂组织军嫂们在户外草地开展联谊聚会的合影场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">关于我们</span>
+        <h2>一群军嫂，把彼此的日常连接成力量</h2>
+        <p>“部队一起玩军嫂”起步于一次次探亲时的闲聊：有人不会买火车票，有人半夜孩子发烧找不到人帮忙，有人随军搬家后一时融不进新城市。我们把这些问题收集起来，慢慢长成了一个品牌——有活动、有故事、有指南，也有一张随时可以拨通的联络网。</p>
+      </div>
+      <div class="card-grid">
+        <article class="feature">
+          <div class="ico">01</div>
+          <h3>线下联谊，打破孤单</h3>
+          <p>每月至少一场城市联谊：手工沙龙、亲子郊游、厨艺交流、读书会。军嫂们带着孩子来，聊部队、聊育儿、聊工作，陌生感在一下午里消散。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">02</div>
+          <h3>军属故事，记录真实</h3>
+          <p>我们把探亲路上的等候、跨省随军的取舍、一个人带娃的深夜写下来。故事经过本人同意发布，不渲染苦情，只留日常里那点坚韧的光。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">03</div>
+          <h3>随军指南，少走弯路</h3>
+          <p>随军手续、租房避坑、子女转学、异地医保、家属就业，我们按时间线整理成清单，帮新军嫂把一团乱麻理成一条路。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">04</div>
+          <h3>军地共建，双向奔赴</h3>
+          <p>与地方社区、公益组织、用人单位合作，为军属提供技能培训与灵活岗位信息，让“军嫂”不只是身份，也是可以成长的角色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities -->
+  <section id="activities">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">联谊活动</span>
+        <h2>近期部队一起玩军嫂活动安排</h2>
+        <p>以下为活跃中的联谊与共建项目，可按关键词检索或切换分类，找到离你最近、最适合带娃参加的那一场。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索活动名称或城市，如：亲子、成都" aria-label="搜索联谊活动">
+          <button class="btn btn-primary" id="searchBtn" type="button" style="padding:.6rem 1rem;font-size:.88rem">搜索</button>
+        </div>
+        <div class="tags" id="tagBar">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="亲子" type="button">亲子</button>
+          <button class="tag-btn" data-tag="技能" type="button">技能</button>
+          <button class="tag-btn" data-tag="户外" type="button">户外</button>
+          <button class="tag-btn" data-tag="探亲" type="button">探亲</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="actGrid">
+        <article class="act-card" data-tags="亲子 户外" data-keywords="亲子郊游 成都 军嫂带娃">
+          <img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?auto=format&fit=crop&w=800&q=70" alt="部队一起玩军嫂在成都组织的军嫂亲子郊游活动，孩子们在草地上玩耍" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">亲子 · 户外 ｜ 12月14日 · 成都</div>
+            <h3>军嫂亲子郊游日：带上娃，去看冬日的山</h3>
+            <p>大巴统一出发，专业领队带队，孩子在自然里撒欢，军嫂们在炉边喝茶聊天。名额限30组家庭，报名优先考虑新随军家属。</p>
+            <div class="act-foot">
+              <span>已有 86 人关注</span>
+              <button class="like-btn" type="button" data-count="86"><span aria-hidden="true">♥</span><span class="num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act-card" data-tags="技能" data-keywords="手工 沙龙 军嫂手作">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="部队一起玩军嫂手工沙龙活动现场，军嫂们围坐制作手工艺品" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">技能 ｜ 12月21日 · 武汉</div>
+            <h3>军嫂手作沙龙：把等待做成一件小物</h3>
+            <p>从零基础开始，两小时完成一件可以寄进军营的礼物。材料全包，附带亲子托管区，让军嫂安心做手工。</p>
+            <div class="act-foot">
+              <span>已有 54 人关注</span>
+              <button class="like-btn" type="button" data-count="54"><span aria-hidden="true">♥</span><span class="num">54</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act-card" data-tags="探亲" data-keywords="探亲 互助 火车站">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="部队一起玩军嫂探亲互助小组在车站接到探亲家属的场景" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">探亲 ｜ 全年滚动 · 全国</div>
+            <h3>探亲互助小组：到达一座陌生城市不再慌</h3>
+            <p>由当地军嫂志愿者接站、指路、临时托管行李，帮助第一次去驻地探亲的家属顺利安顿，全程不收取任何费用。</p>
+            <div class="act-foot">
+              <span>已有 132 人关注</span>
+              <button class="like-btn" type="button" data-count="132"><span aria-hidden="true">♥</span><span class="num">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act-card" data-tags="技能" data-keywords="就业 培训 军属">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="部队一起玩军嫂与地方机构合办的军属就业技能培训课堂" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">技能 ｜ 1月上旬 · 西安</div>
+            <h3>军属灵活就业课堂：把碎片时间变成收入</h3>
+            <p>联合本地用人单位讲解远程客服、社群运营、家政管理等岗位要求，现场可投递简历，并为随军未就业家属提供一对一咨询。</p>
+            <div class="act-foot">
+              <span>已有 73 人关注</span>
+              <button class="like-btn" type="button" data-count="73"><span aria-hidden="true">♥</span><span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act-card" data-tags="户外" data-keywords="徒步 军嫂 健康">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=70" alt="部队一起玩军嫂组织的军嫂轻徒步活动，队伍沿湖岸步道前行" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">户外 ｜ 1月18日 · 杭州</div>
+            <h3>军嫂轻徒步：八公里湖岸，边走边聊</h3>
+            <p>难度适中，全程配医疗志愿者。适合想活动身体又怕强度太大的军嫂，结束后集体午餐，聊聊各自的随军节奏。</p>
+            <div class="act-foot">
+              <span>已有 61 人关注</span>
+              <button class="like-btn" type="button" data-count="61"><span aria-hidden="true">♥</span><span class="num">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="act-card" data-tags="亲子 探亲" data-keywords="家庭 开放日 营区">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=70" alt="军属家庭参加营区开放日，军嫂与孩子在营区门口等待家属" loading="lazy" width="800" height="500">
+          <div class="act-body">
+            <div class="act-meta">亲子 · 探亲 ｜ 节假日排期 · 多地</div>
+            <h3>家庭开放日：把分离的日子补上一张合影</h3>
+            <p>协调驻地单位开放日名额，为军属家庭提供统一集合、摄影纪念与儿童看护，让难得的团圆日不被琐事打乱。</p>
+            <div class="act-foot">
+              <span>已有 148 人关注</span>
+              <button class="like-btn" type="button" data-count="148"><span aria-hidden="true">♥</span><span class="num">148</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories">
+    <div class="wrap story-wrap">
+      <figure class="story-img">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="军嫂们围坐在一起交流随军生活经验的场景" loading="lazy" width="800" height="640">
+      </figure>
+      <div class="story-text">
+        <span class="section-tag">军属故事</span>
+        <h2>“她不是一个人在守，我们是一群人在一起走”</h2>
+        <p>林晓在成都做幼师，丈夫驻地在三百公里外。每个周五晚上，她把孩子哄睡后打开手机，群里的消息总是亮着：有人分享今天做的红烧肉，有人在问哪家医院儿科夜里能挂号，还有人发来一张驻地初雪的照片。她说，这就是“部队一起玩军嫂”给她留下的最实在的东西。</p>
+        <p>和很多军嫂一样，林晓经历过随军手续的反复、孩子转学的焦虑、亲戚“怎么一个人带娃”的追问。过去这些问题只能自己扛，现在她学会了先问一句：“群里有人懂吗？”答案往往几分钟内就出现。</p>
+        <div class="pull">“军嫂不是被照顾的人，而是会彼此照顾的人。联谊的意义，是让我们先成为朋友，再成为战友。”</div>
+        <p>去年冬天，她的丈夫因任务连续两个月无法休假。林晓一度情绪低落，是联谊小组里的两位老朋友轮流来陪她吃饭、帮她接孩子。她把这段经历写成了故事发布在平台上，收到的第一条评论是：“我当时也是这样熬过来的，你不是特例。”</p>
+        <div class="chips">
+          <span class="chip">随军生活</span>
+          <span class="chip">异地探亲</span>
+          <span class="chip">育儿互助</span>
+          <span class="chip">情绪陪伴</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">随军生活指南</span>
+        <h2>从决定随军到扎根新城市，一条清晰的时间线</h2>
+        <p>我们按军嫂们最常遇到的节点，把随军家庭生活拆成五个阶段。每个阶段都有对应的常见问题与可执行清单，帮助新军属少走弯路。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <h3>第一阶段：决定与准备</h3>
+          <p>与家属沟通随军意愿、了解驻地政策、准备婚姻与户籍材料。建议提前两个月列清单，把需要签字盖章的环节集中办理，避免来回奔波。</p>
+        </article>
+        <article class="tl-item">
+          <h3>第二阶段：迁移与落户</h3>
+          <p>涉及户口迁移、住房安排、社保关系转移。我们的随军互助小组会提供当地办理窗口地址和办事顺序，部分城市可提前预约，减少排队时间。</p>
+        </article>
+        <article class="tl-item">
+          <h3>第三阶段：孩子入学</h3>
+          <p>提前准备学籍证明、预防接种证明、居住证明等材料，关注当地转学受理时间窗口。军嫂们可共享各城区学校的实际就读体验，避免信息不对称。</p>
+        </article>
+        <article class="tl-item">
+          <h3>第四阶段：就业与社交</h3>
+          <p>军属可以选择灵活就业、远程岗位或参加本地技能培训。联谊活动是最快的社交入口，一场活动下来，往往就能认识同城的三五个熟人。</p>
+        </article>
+        <article class="tl-item">
+          <h3>第五阶段：长期适应</h3>
+          <p>面对家属长期驻训、节假日不规律的情况，提前建立家庭应急联络表，把邻居、同学家长、小区志愿者纳入其中，让突发情况有人可托。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问题</span>
+        <h2>关于部队一起玩军嫂，你可能想知道的</h2>
+        <p>点击任意问题展开查看。若未找到答案，可通过页面底部方式联系我们的军嫂志愿者。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">参加联谊活动需要收费吗？<span class="m" aria-hidden="true">+</span></button>
+          <div class="faq-a">常规联谊、探亲互助与故事分享均免费开放；涉及包车、餐饮、保险的户外活动，会提前公示成本清单，由参与者均摊。所有费用明细都会在报名页面说明，不存在隐性收费。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不是军嫂，可以参加活动吗？<span class="m" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们主要服务军嫂与军属家庭成员，同时欢迎关心军属群体的志愿者、社区工作者、医护人员与用人单位代表参与共建项目，具体名额以每场活动公告为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台会公开我的个人信息吗？<span class="m" aria-hidden="true">+</span></button>
+          <div class="faq-a">不会。报名信息仅用于活动联络与保险办理。军属故事发布前必须有本人确认，可以选择匿名或化名，涉及驻地、单位、部队番号等敏感内容一律替代表述或删除。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为城市联络志愿者？<span class="m" aria-hidden="true">+</span></button>
+          <div class="faq-a">在所在城市参加过至少一场活动、能够保证每月两小时联络时间的军嫂，可以申请成为城市联络志愿者。我们会提供流程培训与统一的沟通话术，帮助你更好地接待新来的军属。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入部队一起玩军嫂，让等待的日子有回声</h2>
+          <p>无论你是刚刚随军的新军嫂，还是已经扎根多年的老朋友，这里都有一场适合你的活动、一位愿意听你说话的人。填写投稿或报名信息，我们会在两个工作日内与你联系。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <button class="btn btn-primary" id="openJoin" type="button">立即报名 / 投稿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>部队一起玩军嫂</h4>
+        <p>面向军嫂与军属家庭的陪伴型品牌，专注联谊活动、军属故事、随军指南与军地共建。九年来，我们相信陪伴本身就是一种力量。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#activities">联谊活动</a></li>
+          <li><a href="#stories">军属故事</a></li>
+          <li><a href="#guide">随军指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名与投稿</a></li>
+          <li><a href="#activities">城市联络员</a></li>
+          <li><a href="#about">军地共建合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>工作日 9:30–18:00<br>联络邮箱：hello@junshao-together.example<br>志愿者热线：400-000-2026</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 部队一起玩军嫂 · 保留所有权利</span>
+      <span>本站内容经当事人确认后发布，军嫂与军属故事仅用于公益传播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal">
+    <h3 id="joinTitle">报名 / 投稿信息</h3>
+    <p>请留下你想参加的活动或想分享的军属故事概要，我们的军嫂志愿者会尽快回复。</p>
+    <input type="text" id="joinName" placeholder="称呼（如：王军嫂）" aria-label="称呼">
+    <textarea id="joinMsg" placeholder="例如：想报名成都亲子郊游，带一个5岁孩子；或想投稿随军经历" aria-label="报名或投稿内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeJoin" type="button" style="background:#eef4f7;color:#1c2b33;border:1px solid #dbe6ec">取消</button>
+      <button class="btn btn-primary" id="submitJoin" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 活动搜索 + 标签筛选 */
+  var actGrid = document.getElementById('actGrid');
+  var cards = Array.prototype.slice.call(actGrid.querySelectorAll('.act-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = '全部';
+
+  function filterCards(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = (!kw) || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var tip = actGrid.querySelector('.empty-tip');
+    if(visible === 0){
+      if(!tip){
+        tip = document.createElement('p');
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的活动，换个关键词或选择“全部”试试。';
+        actGrid.appendChild(tip);
+      }
+      tip.style.display = '';
+    } else if(tip){
+      tip.style.display = 'none';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      filterCards();
+      showToast('已筛选：' + currentTag);
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    filterCards();
+    if(searchInput.value.trim() !== '') showToast('已搜索：' + searchInput.value.trim());
+  });
+  searchInput.addEventListener('input', filterCards);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* 点赞 */
+  actGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    var liked = btn.classList.toggle('liked');
+    numEl.textContent = liked ? (base + 1) : base;
+    showToast(liked ? '感谢你的关注与支持' : '已取消关注');
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var willOpen = !item.classList.contains('open');
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(willOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 报名弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var submitJoin = document.getElementById('submitJoin');
+  openJoin.addEventListener('click', function(){
+    joinModal.classList.add('show');
+    document.getElementById('joinName').focus();
+  });
+  closeJoin.addEventListener('click', function(){
+    joinModal.classList.remove('show');
+  });
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) joinModal.classList.remove('show');
+  });
+  submitJoin.addEventListener('click', function(){
+    var name = document.getElementById('joinName').value.trim();
+    var msg = document.getElementById('joinMsg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼与报名内容');
+      return;
+    }
+    joinModal.classList.remove('show');
+    document.getElementById('joinName').value = '';
+    document.getElementById('joinMsg').value = '';
+    showToast('提交成功，军嫂志愿者将在两个工作日内联系你');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') joinModal.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，欢迎分享给更多军嫂');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
